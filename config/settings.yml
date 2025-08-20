@@ -1,0 +1,4 @@
+plugins:
+  topnav_mall_admin_enabled:
+    default: true
+    client: true
